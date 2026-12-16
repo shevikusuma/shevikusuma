@@ -381,13 +381,13 @@ I enjoy working with data and organizing information through databases.
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shevikusuma26&show_icons=true&rank_icon=github&bg_color=FFF7F9&title_color=9D526D&text_color=795866&icon_color=C58A9D&border_color=E8B8C7"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shevikusuma&show_icons=true&rank_icon=github&bg_color=FFF7F9&title_color=9D526D&text_color=795866&icon_color=C58A9D&border_color=E8B8C7"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shevikusuma26&layout=compact&langs_count=6&bg_color=FFF7F9&title_color=9D526D&text_color=795866&border_color=E8B8C7"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shevikusuma&layout=compact&langs_count=6&bg_color=FFF7F9&title_color=9D526D&text_color=795866&border_color=E8B8C7"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=shevikusuma26&background=FFF7F9&ring=C58A9D&fire=B76E85&currStreakLabel=9D526D&sideLabels=795866&currStreakNum=9D526D&sideNums=795866&dates=B99AA5&border=E8B8C7"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=shevikusuma&background=FFF7F9&ring=C58A9D&fire=B76E85&currStreakLabel=9D526D&sideLabels=795866&currStreakNum=9D526D&sideNums=795866&dates=B99AA5&border=E8B8C7"/>
 
 </div>
 
@@ -406,7 +406,7 @@ I'm happy to connect, exchange ideas, and explore opportunities to build somethi
 <a href="https://www.linkedin.com/in/shevi-kusuma-wardani-a8a125333/">
 <img src="https://img.shields.io/badge/LinkedIn-9D526D?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/shevikusuma26">
+<a href="https://github.com/shevikusuma">
 <img src="https://img.shields.io/badge/GitHub-C58A9D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
